@@ -1,6 +1,8 @@
 # Intro to Git and GitHub training - Contributor
 
 This repository was created for a training session of
+September
+
 [DIME Analytics](https://www.worldbank.org/en/research/dime/data-and-analytics)
 *Intro to Git and GitHub Training - Contributor*.
 You can read more about DIME Analytics Git and GitHub trainings
@@ -78,3 +80,4 @@ You can modify that script to create a copy of the repo however you want.
 ## Contact
 
 If you have any questions about this training, please email us at dimeanalytics@worldbank.org
+
